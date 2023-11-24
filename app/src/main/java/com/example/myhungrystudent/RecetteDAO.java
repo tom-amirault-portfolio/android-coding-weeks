@@ -31,7 +31,7 @@ public interface RecetteDAO {
     List<Recette> getAllRecettesWithIngredients(ArrayList<String> listeProduits);
     //Requete SQL activité TrouverRecette
 
-    @Query ("SELECT * FROM Recette ORDER BY RAND() LIMIT 1")
+    @Query ("SELECT * FROM Recette ORDER BY RANDOM() LIMIT 1")
     Recette getRecetteHasard();
     //Requete SQL activité RecetteHasard
 }

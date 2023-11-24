@@ -13,6 +13,7 @@ public class RecetteHasard extends AppCompatActivity {
 
     private DatabaseGastronomiqueOperations udo;
     Recette recette_aleatoire ;
+    String lien_recette_aleatoire;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -25,7 +26,7 @@ public class RecetteHasard extends AppCompatActivity {
 
         //choix de la recette aleatoire à afficher
         Recette recette_aleatoire = udo.recetteDAO.getRecetteHasard();
-        String lien_recette_aleatoire = recette_aleatoire.getLien();
+        lien_recette_aleatoire = recette_aleatoire.getLien();
 
         TextView tv1 = findViewById(R.id.tv1) ;
         TextView tv2 = findViewById(R.id.tv2) ;
@@ -49,11 +50,9 @@ public class RecetteHasard extends AppCompatActivity {
     }
 
     public void AccederRecette(View view){
-        String lien = recette_aleatoire.getLien() ;
-
         Intent vers_derniere_page_hasard = new Intent();
         vers_derniere_page_hasard.setClass(this, derniere_page_hasard.class);
-        vers_derniere_page_hasard.putExtra("url", lien);
+        vers_derniere_page_hasard.putExtra("url", lien_recette_aleatoire);
         startActivity(vers_derniere_page_hasard);
     }
 }
