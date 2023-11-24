@@ -21,7 +21,7 @@
         android:layout_alignParentTop="true"
         android:layout_centerVertical="true"
         android:layout_marginTop="16dp"
-        android:text="Trouver une recette" />
+         />
 
 
     <TextView
@@ -31,8 +31,7 @@
         android:layout_below="@id/tv1"
         android:layout_alignStart="@id/tv1"
         android:layout_marginTop="16dp"
-        android:text="Accéder à mes recettes favorites"
-        android:onClick="AccederPageRecettesFavorites"/>
+        />
 
     <TextView
         android:id="@+id/tv4"
@@ -41,8 +40,7 @@
         android:layout_below="@id/tv2"
         android:layout_alignStart="@id/tv2"
         android:layout_marginTop="16dp"
-        android:onClick="AccederRecetteAuHasard"
-        android:text="Recette au hasard !!" />
+        />
 
     <TextView
         android:id="@+id/tv3"
@@ -51,6 +49,15 @@
         android:layout_below="@id/tv4"
         android:layout_alignStart="@id/tv4"
         android:layout_marginTop="16dp" />
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv3"
+        android:layout_alignStart="@id/tv3"
+        android:layout_marginTop="16dp"
+        android:text="Lien Marmiton"
+        android:onClick="AccederRecette"/>
 
 
 </RelativeLayout>
