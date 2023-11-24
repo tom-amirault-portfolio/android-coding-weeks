@@ -32,7 +32,7 @@ public class MainActivity extends AppCompatActivity {
         udo.ajouter(recette3);
         Recette recette4 = new Recette ("salade de poulet",20 , 40 , 2, "https://www.marmiton.org/recettes/recette_salade-de-poulet-a-la-vietnamienne_14330.aspx", "poulet", "choux", "vinaigre de riz");
         udo.ajouter(recette4 );
-        Recette recette5 = new Recette ("poulet à la moutarde",20 , 40 , 2, "https://www.marmiton.org/recettes/recette_poulet-a-la-moutarde-a-l-estragon-et-aux-champignons_19374.aspx", "poulet", "moutarde", "champignons")
+        Recette recette5 = new Recette ("poulet à la moutarde",20 , 40 , 2, "https://www.marmiton.org/recettes/recette_poulet-a-la-moutarde-a-l-estragon-et-aux-champignons_19374.aspx", "poulet", "moutarde", "champignons");
         udo.ajouter(recette5);
         Recette recette6 = new Recette ("poulet teryaki",10 , 40 , 1, "https://www.marmiton.org/recettes/recette_poulet-teriyaki_82647.aspx", "poulet", "soja", "saké");
         udo.ajouter(recette6);
