@@ -13,5 +13,7 @@ public class PageUbereats extends AppCompatActivity {
         setContentView(R.layout.activity_page_ubereats);
 
         Intent page_ubereats = getIntent();
+
+
     }
 }
