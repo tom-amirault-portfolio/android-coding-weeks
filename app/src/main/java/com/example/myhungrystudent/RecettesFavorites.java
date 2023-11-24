@@ -13,5 +13,7 @@ public class RecettesFavorites extends AppCompatActivity {
         setContentView(R.layout.activity_recettes_favorites);
 
         Intent page_recettes_favorites = getIntent();
+        //String nom_recette = page_recettes_favorites.getStringExtra("nomr");
+        //String url = page_recettes_favorites.getStringExtra("url");
     }
 }
