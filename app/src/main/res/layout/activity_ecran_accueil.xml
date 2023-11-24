@@ -41,21 +41,21 @@
         android:id="@+id/button4"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Recette au hasard"
         android:layout_below="@id/button2"
         android:layout_alignStart="@id/button2"
         android:layout_marginTop="16dp"
-        android:onClick="AccederRecetteAuHasard"/>
+        android:onClick="AccederRecetteAuHasard"
+        android:text="Recette au hasard !!" />
 
     <Button
         android:id="@+id/button3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Help"
-        android:onClick = "AccederUbereats"
         android:layout_below="@id/button4"
         android:layout_alignStart="@id/button4"
-        android:layout_marginTop="16dp" />
+        android:layout_marginTop="16dp"
+        android:onClick="AccederUbereats"
+        android:text="Aide" />
 
 
 </RelativeLayout>
