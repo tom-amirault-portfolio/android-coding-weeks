@@ -13,6 +13,18 @@
         android:theme="@style/Theme.MyHungryStudent"
         tools:targetApi="31">
         <activity
+            android:name=".PageUbereats"
+            android:exported="false" />
+        <activity
+            android:name=".RecetteHasard"
+            android:exported="false" />
+        <activity
+            android:name=".RecettesFavorites"
+            android:exported="false" />
+        <activity
+            android:name=".TrouverRecette"
+            android:exported="false" />
+        <activity
             android:name=".EcranAccueil"
             android:exported="true">
             <intent-filter>
