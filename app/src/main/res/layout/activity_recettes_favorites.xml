@@ -1,9 +1,102 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:context=".RecettesFavorites">
+    android:gravity="center"
+    android:layout_height="match_parent">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.8"
+        android:background="@drawable/gordon"
+        android:scaleType="centerCrop" />
+
+    <EditText
+        android:id="@+id/et1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="16dp"
+        android:hint="Renseigner le nom"/>
+
+
+    <EditText
+        android:id="@+id/et2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et1"
+        android:layout_alignStart="@id/et1"
+        android:layout_marginTop="16dp"
+        android:hint="Renseigner le prix" />
+
+    <EditText
+        android:id="@+id/et3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et2"
+        android:layout_alignStart="@id/et2"
+        android:layout_marginTop="16dp"
+        android:hint="Renseigner la durée" />
+
+    <EditText
+        android:id="@+id/et4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et3"
+        android:layout_alignStart="@id/et3"
+        android:layout_marginTop="16dp"
+        android:hint="Renseiger la difficulté (sur 5)" />
+
+    <EditText
+        android:id="@+id/et5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et4"
+        android:layout_alignStart="@id/et4"
+        android:layout_marginTop="16dp"
+        android:hint="Insérez un lien Marmiton" />
+
+    <EditText
+        android:id="@+id/et6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et5"
+        android:layout_alignStart="@id/et5"
+        android:layout_marginTop="16dp"
+        android:hint="Ingrédient 1" />
+
+    <EditText
+        android:id="@+id/et7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et6"
+        android:layout_alignStart="@id/et6"
+        android:layout_marginTop="16dp"
+        android:hint="Ingrédient 2" />
+
+    <EditText
+        android:id="@+id/et8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et7"
+        android:layout_alignStart="@id/et7"
+        android:layout_marginTop="16dp"
+        android:hint="Ingrédient 3" />
+
+    <Button
+        android:id="@+id/butt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et8"
+        android:layout_alignStart="@id/et3"
+        android:layout_marginTop="16dp"
+        android:text="Valider"
+        android:onClick="ajouterbdd" />
+
+
+
+</RelativeLayout>
