@@ -13,6 +13,10 @@ public class EcranAccueil extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_ecran_accueil);
+
+        MediaPlayer musique;
+        musique = MediaPlayer.create(this, R.raw.ratatouilleson);
+        musique.start();
     }
 
     public void AccederPageTrouverRecette(View view) {
@@ -38,4 +42,6 @@ public class EcranAccueil extends AppCompatActivity {
         page_ubereats.setClass(this, PageUbereats.class);
         startActivity(page_ubereats);
     }
+
+
 }
