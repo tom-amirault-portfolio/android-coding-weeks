@@ -23,6 +23,7 @@ public class EcranAccueil extends AppCompatActivity {
 
         //Différents accès retour à la page accueil
         Intent page_accueil_hasard = getIntent();
+        Intent retour_page_accueil_de_trouverrecette = getIntent();
     }
 
     public void AccederPageTrouverRecette(View view) {

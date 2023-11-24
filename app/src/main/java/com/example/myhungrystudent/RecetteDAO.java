@@ -23,6 +23,7 @@ public interface RecetteDAO {
 
     @Query ("SELECT * FROM Recette WHERE NOT EXISTS (SELECT 1 FROM Recette WHERE (ingredient1 NOT IN (:listeProduits)) or (ingredient2 NOT IN (:listeProduits)) or (ingredient3 NOT IN (:listeProduits))) LIMIT 1")
     Recette getRecettesAvecProduits(Vector<String> listeProduits);
+    //Requete SQL activité TrouverRecette
 
     @Query ("SELECT * FROM Recette LIMIT 1")
     Recette getRecetteHasard();

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:context=".TrouverRecetteParNom">
+
+    <Button
+        android:id="@+id/button8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:onClick="BoutonRetourParIngredients"
+        android:text="Return" />
+
+    <EditText
+        android:id="@+id/nouveau_ingredientID"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:ems="10"
+        android:hint="Entrez un ingédient"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/entrez_ingredientID"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="enregistrer_ingredient"
+        android:text="Valider l'ingédient" />
+
+    <Button
+        android:id="@+id/rechercher_recettesID"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="passer_aux_recettes"
+        android:text="Rechercher recettes" />
+</LinearLayout>
