@@ -21,6 +21,7 @@ public class TrouverRecetteParIngredients extends AppCompatActivity {
     Button rechercher_recettes;
     EditText nouveau_ingredient;
     LinearLayout ll;
+    String ingredient;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -31,6 +32,10 @@ public class TrouverRecetteParIngredients extends AppCompatActivity {
 
         //Initialisation des ingrédients disponibles
         ingredients = new ArrayList<String>();
+
+        //Références aux Views du Layout
+        nouveau_ingredient = findViewById(R.id.nouveau_ingredientID);
+        ll = findViewById(R.id.llID);
     }
 
     public void BoutonRetourParIngredients(View view) {
@@ -40,7 +45,7 @@ public class TrouverRecetteParIngredients extends AppCompatActivity {
     }
 
     public void enregistrer_ingredient(View view) {
-        String ingredient = nouveau_ingredient.getText().toString();
+        ingredient = nouveau_ingredient.getText().toString();
         ingredients.add(ingredient);
 
         //Affichage du nouvel ingrédient
