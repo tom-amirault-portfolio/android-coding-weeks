@@ -11,7 +11,6 @@ import android.webkit.WebViewClient;
 
 public class PageUbereats extends AppCompatActivity {
 
-    public class ubereat extends AppCompatActivity {
 
 
         @Override
@@ -19,9 +18,9 @@ public class PageUbereats extends AppCompatActivity {
             super.onCreate(savedInstanceState);
             setContentView(R.layout.activity_page_ubereats);
 
-            Intent page_ubereats = getIntent();
+            // Intent page_ubereats = getIntent();
 
-            String url = "https://www.ubereats.com/fr";
+            String url = "https://www.deliveroo.fr";
             WebView maWebView = findViewById(R.id.maweb);
             maWebView.setWebViewClient(new WebViewClient());
             maWebView.loadUrl(url);
@@ -31,4 +30,3 @@ public class PageUbereats extends AppCompatActivity {
 
         }
     }
-}

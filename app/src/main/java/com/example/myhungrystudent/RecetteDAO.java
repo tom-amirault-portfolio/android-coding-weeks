@@ -18,6 +18,7 @@ public interface RecetteDAO {
 
     @Query ("SELECT * FROM Recette WHERE nomr = :nom LIMIT 1")
     Recette getRecetteByNom(String nom);
+    //Requete SQL activité RecetteIndividuelle
 
     @Query ("SELECT * FROM Recette")
     List<Recette> getAllRecettes();

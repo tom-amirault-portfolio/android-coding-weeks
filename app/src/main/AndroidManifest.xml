@@ -18,6 +18,9 @@
             android:name=".derniere_page_hasard"
             android:exported="false" />
         <activity
+            android:name=".RecetteIndividuelle"
+            android:exported="false" />
+        <activity
             android:name=".ListeRecettesParIngredients"
             android:exported="false" />
         <activity
