@@ -4,6 +4,7 @@ import androidx.room.Dao;
 import androidx.room.Insert;
 import androidx.room.Query;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Vector;
 
@@ -21,8 +22,12 @@ public interface RecetteDAO {
     @Query ("SELECT * FROM Recette")
     List<Recette> getAllRecettes();
 
-    @Query ("SELECT * FROM Recette WHERE NOT EXISTS (SELECT 1 FROM Recette WHERE (ingredient1 NOT IN (:listeProduits)) or (ingredient2 NOT IN (:listeProduits)) or (ingredient3 NOT IN (:listeProduits))) LIMIT 1")
-    Recette getRecettesAvecProduits(Vector<String> listeProduits);
+    @Query ("SELECT * FROM Recette " +
+            "WHERE (ingredient1 IN (:listeProduits) AND " +
+            "ingredient2 IN (:listeProduits) AND " +
+            "ingredient3 IN (:listeProduits)) " +
+            "LIMIT 10")
+    List<Recette> getAllRecettesWithIngredients(ArrayList<String> listeProduits);
     //Requete SQL activité TrouverRecette
 
     @Query ("SELECT * FROM Recette LIMIT 1")
