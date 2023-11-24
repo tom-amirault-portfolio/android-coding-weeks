@@ -12,8 +12,9 @@ public class derniere_page_hasard extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_derniere_page_hasard);
-        Intent intent = getIntent() ;
-        String url = intent.getStringExtra("url") ;
+
+        Intent vers_derniere_page_hasard = getIntent() ;
+        String url = vers_derniere_page_hasard.getStringExtra("url") ;
 
         //affichage du site
         WebView maWebView = findViewById(R.id.mawebv);
