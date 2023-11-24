@@ -12,7 +12,7 @@ import android.widget.TextView;
 public class RecetteHasard extends AppCompatActivity {
 
     private DatabaseGastronomiqueOperations udo;
-    private Recette recette_aleatoire ;
+    Recette recette_aleatoire ;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
