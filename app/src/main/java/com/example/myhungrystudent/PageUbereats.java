@@ -11,7 +11,7 @@ import android.webkit.WebViewClient;
 
 public class PageUbereats extends AppCompatActivity {
 
-    public class FinActivity extends AppCompatActivity {
+    public class ubereat extends AppCompatActivity {
 
 
         @Override
