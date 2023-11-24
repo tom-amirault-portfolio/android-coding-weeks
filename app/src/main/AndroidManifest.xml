@@ -15,6 +15,9 @@
         android:theme="@style/Theme.MyHungryStudent"
         tools:targetApi="31">
         <activity
+            android:name=".AfficherRecetteChoisieParmiLes5"
+            android:exported="false" />
+        <activity
             android:name=".derniere_page_hasard"
             android:exported="false" />
         <activity
