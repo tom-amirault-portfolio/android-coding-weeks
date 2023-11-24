@@ -4,6 +4,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
 
 public class RecetteHasard extends AppCompatActivity {
 
@@ -21,5 +24,17 @@ public class RecetteHasard extends AppCompatActivity {
 
         //choix de la recette aleatoire à afficher
         Recette recette_aleatoire = udo.recetteDAO.getRecetteHasard();
+        String lien_recette_aleatoire = recette_aleatoire.getLien();
+
+        //affichage du site
+        WebView maWebView = findViewById(R.id.maweb);
+        maWebView.setWebViewClient(new WebViewClient());
+        maWebView.loadUrl(lien_recette_aleatoire);
+    }
+
+    public void RetourAccueilHasard(View view) {
+        Intent page_accueil_hasard = new Intent();
+        page_accueil_hasard.setClass(this, EcranAccueil.class);
+        startActivity(page_accueil_hasard);
     }
 }

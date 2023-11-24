@@ -2,6 +2,7 @@ package com.example.myhungrystudent;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
@@ -53,5 +54,11 @@ public class MainActivity extends AppCompatActivity {
     public void test(View view) {
         String nom_recette = udo.recetteDAO.getRecettesAvecProduits(produits).getNomr();
         Toast.makeText(getApplicationContext(), nom_recette, Toast.LENGTH_SHORT).show();
+    }
+
+    public void AccederEcranAccueil(View view) {
+        Intent page_ecran_accueil = new Intent();
+        page_ecran_accueil.setClass(this, EcranAccueil.class);
+        startActivity(page_ecran_accueil);
     }
 }

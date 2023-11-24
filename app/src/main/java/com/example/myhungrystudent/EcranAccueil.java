@@ -17,6 +17,12 @@ public class EcranAccueil extends AppCompatActivity {
         MediaPlayer musique;
         musique = MediaPlayer.create(this, R.raw.ratatouilleson);
         musique.start();
+
+        //Accès depuis la page de chargement
+        Intent page_ecran_accueil = getIntent();
+
+        //Différents accès retour à la page accueil
+        Intent page_accueil_hasard = getIntent();
     }
 
     public void AccederPageTrouverRecette(View view) {

@@ -26,4 +26,5 @@ public interface RecetteDAO {
 
     @Query ("SELECT * FROM Recette LIMIT 1")
     Recette getRecetteHasard();
+    //Requete SQL activité RecetteHasard
 }
