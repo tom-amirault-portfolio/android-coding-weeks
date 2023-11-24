@@ -19,13 +19,15 @@ public class PageUbereats extends AppCompatActivity {
             super.onCreate(savedInstanceState);
             setContentView(R.layout.activity_page_ubereats);
 
+            Intent page_ubereats = getIntent();
+
             String url = "https://www.ubereats.com/fr";
             WebView maWebView = findViewById(R.id.maweb);
             maWebView.setWebViewClient(new WebViewClient());
             maWebView.loadUrl(url);
 
 
-            Intent page_ubereats = getIntent();
+
 
         }
     }
